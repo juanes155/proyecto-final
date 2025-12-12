@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Comunicación</title>
+    <!-- Restaurando CSS personalizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navegador (restaurado a versión personalizada) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class="logo" href="#inicio" onclick="showSection('inicio', event)">📢 Comunicación</a>
+
+            <ul class="nav-menu">
+                <li><a class="nav-link active" href="#inicio" onclick="showSection('inicio', event)">Inicio</a></li>
+                <li><a class="nav-link" href="#verbal" onclick="showSection('verbal', event)">Comunicación Verbal</a>
+                </li>
+                <li><a class="nav-link" href="#noVerbal" onclick="showSection('noVerbal', event)">Comunicación No
+                        Verbal</a></li>
+                <li><a class="nav-link" href="#cuento" onclick="showSection('cuento', event)">Cuento</a></li>
+                <li><a class="nav-link" href="#pelicula" onclick="showSection('pelicula', event)">Funciones del
+                        Lenguaje</a></li>
+                <li><a class="nav-link" href="#reflexion" onclick="showSection('reflexion', event)">Reflexión</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button id="themeToggle" class="btn-theme" title="Cambiar tema">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <!-- Sección Inicio -->
+        <section id="inicio" class="section active">
+            <div class="inicio-content">
+                <div class="intro-text">
+                    <h2>Bienvenido al Blog de Comunicación</h2>
+                    <p>La comunicación es el proceso mediante el cual compartimos información, ideas y emociones. Es
+                        fundamental en nuestra vida cotidiana y en nuestras relaciones personales y profesionales.</p>
+                    <p>En este blog exploraremos los diferentes tipos de comunicación, desde la verbal hasta la no
+                        verbal, y cómo influyen en nuestras interacciones.</p>
+                </div>
+
+                <div class="main-image">
+                    <img src="https://via.placeholder.com/400x300?text=Comunicación+Efectiva"
+                        alt="Comunicación Efectiva">
+                </div>
+            </div>
+
+            <div class="info-grid">
+                <h3>Información General</h3>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>📝 Definición</h4>
+                        <p>La comunicación es el intercambio de información entre individuos o grupos para transmitir
+                            conocimiento, sentimientos y experiencias.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎯 Importancia</h4>
+                        <p>Una comunicación efectiva mejora las relaciones, resuelve conflictos y facilita la
+                            colaboración en equipos de trabajo.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🌐 Tipos</h4>
+                        <p>Existen varios tipos de comunicación: verbal, no verbal, escrita, visual y digital, cada una
+                            con características únicas.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>💬 Elementos</h4>
+                        <p>Todo proceso de comunicación incluye: emisor, mensaje, receptor, canal y retroalimentación.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Perfil de usuarios -->
+            <div class="users-section">
+                <h3>Autores del Blog</h3>
+                <div class="users-container">
+                    <div class="user-card">
+                       
+                        <h4>José Miguel</h4>
+                        <p class="role">Especialista en Comunicación Verbal</p>
+                        <p class="bio">Apasionado por la oratoria y la comunicación efectiva. Dedicado a enseñar
+                            técnicas de expresión oral y negociación.</p>
+                        <div class="contact">
+                            <span>📧 jose.miguel@blog.com</span>
+                        </div>
+                    </div>
+
+                    <div class="user-card">
+                        
+                        <h4>Juan Esteban</h4>
+                        <p class="role">Especialista en Comunicación No Verbal</p>
+                        <p class="bio">Experto en lenguaje corporal y comunicación no verbal. Fascinado por cómo nuestro
+                            cuerpo comunica mensajes silenciosos.</p>
+                        <div class="contact">
+                            <span>📧 juan.esteban@blog.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+        <!-- Sección Comunicación Verbal -->
+        <section id="verbal" class="section">
+            <h2>Comunicación Verbal</h2>
+            <div class="verbal-section">
+                <div class="verbal-content">
+                    <h5>Juan Esteban</h5>
+                    <h4>1. Tipos de Comunicación en la Interacción Cotidiana</h4>
+                    <p>Según estudios sobre comunicación, los seres humanos asumen tres tipos principales de
+                        comunicación:</p>
+                    <ul>
+                        <li><strong>Comunicación Pasiva:</strong> La persona evita expresar sus opiniones</li>
+                        <li><strong>Comunicación Agresiva:</strong> La persona impone sus opiniones sin considerar a
+                            otros</li>
+                        <li><strong>Comunicación Asertiva:</strong> La persona expresa sus opiniones respetando a los
+                            demás</li>
+                    </ul>
+                    <p>Estas categorías describen cómo nos comunicamos (tono, actitud, respeto por uno mismo y por los
+                        demás) más que qué comunicamos. Algunos textos incluyen un cuarto estilo:
+                        <strong>pasivo-agresivo</strong>, que consiste en tirar indirectas sin expresárselo directamente
+                        a la persona.
+                    </p>
+
+                    <h4>2. Diferencia entre Comunicación Agresiva y Pasiva</h4>
+
+                    <h5>Comunicación Pasiva:</h5>
+                    <ul>
+                        <li>La persona evita expresar sus propios pensamientos, sentimientos o necesidades</li>
+                        <li>Prioriza los deseos de otros sobre los suyos</li>
+                        <li>Tiene dificultad para establecer límites</li>
+                        <li>Se comunica poco o de modo dubitativo</li>
+                        <li><strong>Ejemplo:</strong> "Uhm, está bien… lo que tú digas…" aunque en realidad quiera algo
+                            distinto</li>
+                    </ul>
+
+                    <h5>Comunicación Agresiva:</h5>
+                    <ul>
+                        <li>La persona impone sus propios pensamientos, sentimientos o necesidades por encima de los
+                            demás</li>
+                        <li>No respeta los derechos del otro</li>
+                        <li>Puede usar tono alto, intimidación, críticas</li>
+                        <li><strong>Ejemplo:</strong> "¡Claro que lo harás! ¿Qué te pasa que nunca haces lo que debes?"
+                        </li>
+                    </ul>
+
+                    <h5>Diferencia Clave:</h5>
+                    <p>En la comunicación <strong>pasiva</strong> el comunicador se suprime y se niega a afirmar sus
+                        derechos. En la comunicación <strong>agresiva</strong> domina e impone, negando los derechos del
+                        otro.</p>
+
+                    <h4>3. Ejemplo de Comunicación Pasivo-Agresiva en la Vida Cotidiana</h4>
+                    <p><strong>Escenario en una oficina:</strong></p>
+                    <p>Carla le pide a Manuel que revise un informe junto con ella, pero Manuel no tenía tiempo. En vez
+                        de decir "no puedo ahora" de forma clara, Manuel responde con un "Sí, claro, lo haré mañana sin
+                        falta" con un tono medio forzado.</p>
+                    <p>Luego retrasa la entrega, lo deja para el final y cuando Carla le pregunta dónde está, Manuel
+                        dice: "Bueno, pensé que te avisaría cuando lo tuviera…" Carla descubre que él hizo lo mínimo.
+                        Entonces Manuel al final dice algo tipo: "Pues pensé que lo valorabas…" mostrando molestia, sin
+                        decirlo directamente.</p>
+
+                    <h4>4. Características de la Comunicación Asertiva</h4>
+                    <p>La comunicación asertiva se caracteriza por expresar pensamientos, sentimientos y necesidades de
+                        manera clara, directa y respetuosa, promoviendo un intercambio equilibrado:</p>
+                    <ol>
+                        <li><strong>Claridad y precisión:</strong> Se expresa el mensaje de forma directa, sin
+                            ambigüedades, asegurando que sea comprendido</li>
+                        <li><strong>Respeto mutuo:</strong> Se comunica con empatía, considerando los derechos y
+                            sentimientos de los demás, sin ser agresivo ni sumiso</li>
+                        <li><strong>Confianza:</strong> Se muestra seguridad en lo que se dice, utilizando un tono firme
+                            pero no impositivo</li>
+                        <li><strong>Escucha activa:</strong> Implica prestar atención a la otra persona, validando sus
+                            puntos de vista y fomentando el diálogo</li>
+                        <li><strong>Control emocional:</strong> Se gestionan las emociones para evitar reacciones
+                            impulsivas, manteniendo la calma incluso en situaciones tensas</li>
+                        <li><strong>Uso de "yo" en lugar de "tú":</strong> Se emplean frases como "yo siento" o "yo
+                            pienso" para evitar culpar o juzgar a otros, reduciendo conflictos</li>
+                        <li><strong>Honestidad:</strong> Se expresa la verdad de forma constructiva, sin manipulaciones
+                            ni evasivas</li>
+                        <li><strong>Adaptabilidad:</strong> Se ajusta el mensaje según el contexto y la persona,
+                            manteniendo la autenticidad</li>
+                    </ol>
+
+                    <h4>5. Análisis de Estilos de Comunicación en Diferentes Personajes</h4>
+                    <p>Al analizar diferentes situaciones comunicativas, podemos identificar los estilos:</p>
+                    <ul>
+                        <li><strong>Primer Personaje - Agresivo:</strong> Por el tono de su voz y la forma impositiva de
+                            comunicar</li>
+                        <li><strong>Segundo Personaje - Pasivo:</strong> Por la calma que tuvo al hablar, sin expresar
+                            sus opiniones claramente</li>
+                        <li><strong>Tercer Personaje - Asertivo:</strong> Por interrumpir su diversión de forma clara y
+                            respetuosa</li>
+                        <li><strong>Cuarto Personaje - Pasivo:</strong> Por su forma de hablar hacia el chef, sin
+                            establecer límites claros</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divisor para próximo contenido -->
+            <div class="content-divider">
+                <hr>
+                <p class="divider-text">~ Jose Miguel Lora Loaiza ~</p>
+                <hr>
+            </div>
+            <div class="verbal-section">
+                <div class="verbal-content">
+                    <h2>1. ¿Cuáles son los tipos de comunicación que asumen los seres humanos en su interacción
+                        cotidiana?
+                    </h2>
+                    <p>Los principales tipos de comunicación que asumen las personas son:</p>
+                    <ul>
+                        <li><strong>Comunicación pasiva:</strong> la persona evita expresar sus opiniones o
+                            sentimientos
+                            para evitar conflictos.</li>
+                        <li><strong>Comunicación agresiva:</strong> se impone la opinión sin respetar a los demás.
+                        </li>
+                        <li><strong>Comunicación pasiva-agresiva:</strong> combina la evitación del conflicto con
+                            expresiones indirectas de enojo o manipulación.</li>
+                        <li><strong>Comunicación asertiva:</strong> expresa ideas, sentimientos y necesidades de
+                            manera
+                            clara, directa y respetuosa.</li>
+                    </ul>
+
+                    <h2>2. ¿Cuál es la diferencia entre comunicación agresiva y comunicación pasiva?</h2>
+                    <p>
+                        En la comunicación agresiva, la persona busca dominar o imponer su punto de vista sin
+                        considerar los
+                        sentimientos o derechos de los demás.
+                        En la comunicación pasiva, la persona no defiende sus propios derechos ni expresa lo que
+                        piensa,
+                        permitiendo que otros tomen decisiones por ella.
+                        <br><strong>En resumen:</strong> la comunicación agresiva <em>impone</em>, la comunicación
+                        pasiva
+                        <em>se somete</em>.
+                    </p>
+
+                    <h2>3. Ejemplo de comunicación pasiva-agresiva en la vida cotidiana</h2>
+                    <p>
+                        Un compañero de trabajo acepta hacer una tarea que no quería, pero luego la realiza
+                        lentamente o con
+                        errores a propósito para mostrar su molestia sin decirlo directamente.
+                        Esto demuestra una actitud pasiva-agresiva: no confronta, pero expresa su inconformidad de
+                        forma
+                        indirecta.
+                    </p>
+
+                    <h2>4. ¿Qué características tiene la comunicación asertiva?</h2>
+                    <ul>
+                        <li>Expresa pensamientos y sentimientos de forma directa y respetuosa.</li>
+                        <li>Escucha activamente y respeta las opiniones de los demás.</li>
+                        <li>Mantiene el control emocional.</li>
+                        <li>Busca soluciones y acuerdos, no ganar discusiones.</li>
+                        <li>Usa un lenguaje corporal congruente y un tono calmado.</li>
+                    </ul>
+
+                    <h2>5. Respuestas al video</h2>
+                    <p>Video: <a href="https://www.youtube.com/watch?v=u4sQ9jwySz4"
+                            target="_blank">https://www.youtube.com/watch?v=u4sQ9jwySz4</a></p>
+
+                    <h3>Primera escena:</h3>
+                    <ul>
+                        <li>El personaje fue <strong>agresivo</strong>.</li>
+                    </ul>
+
+                    <h3>Segunda escena:</h3>
+                    <ul>
+                        <li>El personaje fue <strong>asertivo</strong>.</li>
+                    </ul>
+
+                    <h3>Tercera escena:</h3>
+                    <ul>
+                        <li>La señora Cara de Papa es <strong>pasiva-agresiva</strong>.</li>
+                        <li>El señor Cara de Papa es <strong>agresivo</strong>.</li>
+                    </ul>
+
+                    <h3>Cuarta escena:</h3>
+                    <ul>
+                        <li>El chef fue <strong>agresivo</strong>.</li>
+                        <li>El empleado fue <strong>pasivo</strong>.</li>
+                        <li>La empleada fue <strong>pasivo-agresiva</strong>.</li>
+                    </ul>
+                </div>
+
+                
+
+        </section>
+        <section id="noVerbal" class="section">
+            <h2>Comunicación No Verbal</h2>
+            <div class="movie-content">
+               
+                <div class="movie-text">
+                    <h3>Análisis de la Película</h3>
+                    <p><strong>"El Color del Paraíso"</strong> es una película que explora profundamente la comunicación
+                        no verbal y cómo la conexión humana trasciende las limitaciones físicas.</p>
+
+                    <h4>Escenas clave de comunicación no verbal:</h4>
+
+                    <h5>Escena 1: El Abrazo de los Padres</h5>
+                    <p>Cuando los padres recogieron a sus hijos, los abrazaban demostrándoles cariño mediante los
+                        abrazos. Este gesto transmite amor, seguridad y aceptación sin necesidad de palabras.</p>
+
+                    <h5>Escena 2: Mohammad y el Viento</h5>
+                    <p>Mohammad extiende sus manos para sentir el viento, lo que muestra su conexión con la naturaleza y
+                        su capacidad para experimentar el mundo a través de sus sentidos. Con esto demuestra que utiliza
+                        su cuerpo para interactuar con su entorno, comunicándose de manera única con el mundo que lo
+                        rodea.</p>
+                    <!--  -->
+                    <h4>Concepto: Kinésica</h4>
+                    <p>La kinestesia, también conocida como kinésica o lenguaje corporal, se refiere al estudio de los
+                        movimientos corporales y su significado en la comunicación no verbal. Esto incluye:</p>
+                    <ul>
+                        <li>Posturas</li>
+                        <li>Gestos</li>
+                        <li>Movimientos de manos y brazos</li>
+                        <li>Expresiones faciales</li>
+                        <li>Contacto visual</li>
+                        <li>Proximidad física</li>
+                    </ul>
+
+                    <h4>Importancia de la Kinésica:</h4>
+                    <p>La kinestesia puede transmitir emociones, intenciones y actitudes, y puede variar según la
+                        cultura y el contexto. Algunos ejemplos de kinestesia incluyen:</p>
+                    <ul>
+                        <li><strong>Un abrazo cálido:</strong> para mostrar afecto</li>
+                        <li><strong>Un apretón de manos firme:</strong> para mostrar confianza</li>
+                        <li><strong>Un gesto de la mano:</strong> para saludar o despedirse</li>
+                        <li><strong>Una postura erguida:</strong> para mostrar seguridad y confianza</li>
+                    </ul>
+
+                    <h4>Características clave:</h4>
+                    <p>La kinestesia puede ser consciente o inconsciente, y puede influir en la forma en que los demás
+                        nos perciben y responden a nosotros. En "El Color del Paraíso", cada movimiento de Mohammad
+                        comunica su emociones, sus deseos y su forma única de experimentar el mundo.</p>
+
+                    <h4>Lecciones importantes:</h4>
+                    <ol>
+                        <li>La comunicación no verbal puede ser tan poderosa como las palabras</li>
+                        <li>El lenguaje corporal revela nuestras emociones más profundas</li>
+                        <li>Los abrazos y el contacto físico comunican amor y seguridad</li>
+                        <li>Nuestro cuerpo se comunica constantemente con el entorno</li>
+                        <li>La kinésica es universal, aunque puede variar culturalmente</li>
+                    </ol>
+
+                    <p style="font-size: 0.9rem; color: #999; margin-top: 1.5rem;">Fuente: ChatGPT</p>
+                </div>
+            </div>
+
+            <!-- Divisor para otra reseña -->
+            <div class="content-divider">
+                <hr>
+                <p class="divider-text">~Jose Miguel Lora Loaiza~</p>
+                <hr>
+            </div>
+            <div class="movie-content">
+                <div class="additional-content movie-text">
+                    <h1>Paralenguaje</h1>
+
+                    <h2>1. Definición</h2>
+                    <p>
+                        El paralenguaje es el conjunto de elementos no verbales de la voz que acompañan al lenguaje
+                        hablado
+                        y que comunican emociones, intenciones, actitudes y estados psicológicos.
+                        <br>No es qué se dice, sino <strong>cómo</strong> se dice.
+                        <br>Incluye: tono, volumen, ritmo, pausas, énfasis, risas, suspiros, silencios, etc.
+                    </p>
+
+                    <h2>2. Importancia del paralenguaje</h2>
+                    <ul>
+                        <li>Cambia totalmente el significado de un mensaje.</li>
+                        <li>Permite detectar emociones ocultas.</li>
+                        <li>Señala si alguien miente, duda o está seguro.</li>
+                        <li>Añade matices y profundidad a la comunicación.</li>
+                        <li>Complementa o contradice las palabras.</li>
+                    </ul>
+                    <p><strong>Más del 35% del significado emocional del mensaje depende del paralenguaje.</strong></p>
+
+                    <h2>3. Elementos del paralenguaje</h2>
+                    <ol>
+                        <li><strong>Tono de voz:</strong> manifiesta emociones (alegría, enojo, tristeza, ironía).</li>
+
+                        <li><strong>Volumen:</strong>
+                            <ul>
+                                <li>Alto → enojo, autoridad, entusiasmo.</li>
+                                <li>Bajo → timidez, tristeza, intimidad.</li>
+                            </ul>
+                        </li>
+
+                        <li><strong>Ritmo:</strong>
+                            <ul>
+                                <li>Rápido → ansiedad, emoción, urgencia.</li>
+                                <li>Lento → duda, reflexión, cansancio.</li>
+                            </ul>
+                        </li>
+
+                        <li><strong>Pausas:</strong>
+                            <ul>
+                                <li>Largas → sorpresa, tensión, duda, dolor.</li>
+                                <li>Cortas → seguridad, fluidez.</li>
+                            </ul>
+                        </li>
+
+                        <li><strong>Énfasis:</strong> destacar una palabra cambia el sentido del mensaje.</li>
+
+                        <li><strong>Timbre:</strong> “color” único de cada voz; transmite personalidad.</li>
+
+                        <li><strong>Risas, suspiros, llanto:</strong> expresan emociones más claramente que las
+                            palabras.</li>
+
+                        <li><strong>Muletillas:</strong> “Ehm…”, “pues…”, “o sea…”. Reflejan nervios, inseguridad o
+                            costumbre.</li>
+
+                        <li><strong>Silencios:</strong> son parte del mensaje; pueden comunicar más que la voz.</li>
+
+                        <li><strong>Calidad vocal:</strong> ronquera, voz temblorosa, voz tensa.</li>
+                    </ol>
+
+                    <h2>4. Tipos de paralenguaje</h2>
+
+                    <h3>A. Vocalizaciones</h3>
+                    <ul>
+                        <li>Risas</li>
+                        <li>Gruñidos</li>
+                        <li>Llanto</li>
+                        <li>Suspiros</li>
+                        <li>Tarareos</li>
+                        <li>Bufidos</li>
+                    </ul>
+
+                    <h3>B. Cualidades de la voz</h3>
+                    <ul>
+                        <li>Tono</li>
+                        <li>Timbre</li>
+                        <li>Intensidad (volumen)</li>
+                        <li>Velocidad</li>
+                        <li>Ritmo</li>
+                        <li>Fluidez</li>
+                    </ul>
+
+                    <h3>C. Segmentos suprasegmentales</h3>
+                    <ul>
+                        <li>Acentos</li>
+                        <li>Entonación</li>
+                        <li>Pausas</li>
+                        <li>Prolongación de sílabas</li>
+                    </ul>
+
+                    <h3>D. Fenómenos paralingüísticos no vocales</h3>
+                    <ul>
+                        <li>Jadeos</li>
+                        <li>Respiración profunda</li>
+                        <li>Golpe de manos para marcar énfasis</li>
+                        <li>Sonidos al hablar (chistar, tragar saliva fuerte)</li>
+                    </ul>
+
+                    <h2>5. Funciones del paralenguaje</h2>
+                    <ol>
+                        <li><strong>Afectiva:</strong> transmite emociones.</li>
+                        <li><strong>Reguladora:</strong> marca turnos en la conversación.</li>
+                        <li><strong>Enfática:</strong> destaca ideas importantes.</li>
+                        <li><strong>Contradictoria:</strong> puede oponerse al mensaje verbal (ej. decir “estoy bien”
+                            con voz apagada).</li>
+                        <li><strong>Relacional:</strong> expresa niveles de respeto, confianza o distancia.</li>
+                        <li><strong>Expresiva:</strong> manifiesta personalidad y estado mental.</li>
+                        <li><strong>Contextual:</strong> da pistas sobre la situación (relajación, peligro, intimidad).
+                        </li>
+                    </ol>
+
+                    <h2>6. ¿Cómo analizar el paralenguaje?</h2>
+
+                    <h3>A. Escucha las variaciones en la voz</h3>
+                    <ul>
+                        <li>Cambios repentinos de volumen</li>
+                        <li>Quiebres en el tono</li>
+                        <li>Aceleración del ritmo</li>
+                        <li>Pausas inesperadas</li>
+                    </ul>
+
+                    <h3>B. Observa si coincide con las palabras</h3>
+                    <p>Si dice “estoy feliz” con tono plano → contradicción.</p>
+
+                    <h3>C. Detecta emociones en la voz</h3>
+                    <ul>
+                        <li>Temblor → miedo o llanto reprimido</li>
+                        <li>Ronquera → enojo o agotamiento</li>
+                        <li>Voz aguda → sorpresa, emoción, ansiedad</li>
+                        <li>Voz grave → calma o autoridad</li>
+                    </ul>
+
+                    <h3>D. Ubica el contexto</h3>
+                    <p>Un mismo tono puede significar cosas diferentes según la situación.</p>
+
+                    <h2>7. Ejemplos simples de paralenguaje</h2>
+
+                    <h3>1. “Gracias…”</h3>
+                    <ul>
+                        <li>Con tono seco → molestia</li>
+                        <li>Con tono suave → gratitud</li>
+                        <li>Con tono alto y rápido → emoción</li>
+                        <li>Con pausa larga → decepción</li>
+                    </ul>
+
+                    <h3>2. “¿De verdad?”</h3>
+                    <ul>
+                        <li>Tono ascendente → sorpresa genuina</li>
+                        <li>Tono plano → duda</li>
+                        <li>Tono irónico → burla</li>
+                    </ul>
+
+                    <h3>3. Silencio después de una pregunta</h3>
+                    <ul>
+                        <li>Incomodidad</li>
+                        <li>Reflexión</li>
+                        <li>Rechazo</li>
+                        <li>Tristeza</li>
+                    </ul>
+
+                    <h2>8. Paralenguaje en el cine (ejemplo general)</h2>
+                    <ul>
+                        <li>Susurros para mostrar intimidad o miedo</li>
+                        <li>Pausas largas para crear suspenso</li>
+                        <li>Gritos para liberar tensión</li>
+                        <li>Voz temblorosa para mostrar dolor</li>
+                        <li>Risas falsas para generar ironía</li>
+                    </ul>
+
+                    <p>Si deseas, puedo hacer un análisis específico de alguna película o personaje.</p>
+
+                    <h2>Bibliografía</h2>
+                    <p>Fuente: https://chatgpt.com/</p>
+                    <p>Prompt: “Dame todo lo referente sobre paralenguaje”</p>
+                    <p>Fecha: 19/11/2025</p>
+
+                    <h2>El color del paraíso</h2>
+
+                    <h3>Escena 1</h3>
+                    <p>
+                        El paralenguaje se refleja cuando Mohammad espera a que su padre llegue:
+                        se observa un volumen de voz bajo y suave; Mohammad está ansioso y dolido porque su padre no
+                        llega,
+                        pero cuando este llega intenta mostrarse fuerte.
+                    </p>
+
+                    <h3>Escena 2</h3>
+                    <p>
+                        El paralenguaje se refleja cuando el padre de Mohammad habla con la abuela:
+                        usa un tono de voz cortante y tenso, habla rápido; intenta mostrarse firme,
+                        pero el paralenguaje revela culpa, ansiedad, egoísmo y vergüenza.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+        <section id="cuento" class="section">
+            <!-- Primer Cuento -->
+            <div class="story-section">
+                <h2>La sapa caramelo: Juan Esteban </h2>
+                <div class="story-content">
+                    <p>Estaba la Sapo Caramelo sentada a la orilla del río Cauca en el peñasco más alto de la región,
+                        estaba mirando el atardecer mientras esperaba a su amado Sapo. Cada vez se hacía más tarde y el
+                        Sapo aún no aparecía. Ella, preocupada, salió a buscarlo.</p>
+
+                    <p>Mientras lo buscaba en la entrada de la selva, se encontró con un renacuajo lleno de moco, el
+                        cual le pedía ayuda para poder quitarse todo ese moco que tenía impregnado. Ella respondió que
+                        no podría ya que tenía que encontrar a su amado. El renacuajo le dijo: "¡Ayúdame y yo te ayudaré
+                        a encontrar a tu amado!"</p>
+
+                    <p>La Sapo Caramelo accedió. El Renacuajo, agradecido, la ayudó a buscarlo. Cuando en medio del
+                        bosque se encontraron con un separador de estacas en cuyo interior había una casa, ellos
+                        trataron de ingresar para ver si se encontraba el Sapo. Pero la puerta tenía una cuerda con un
+                        nudo que no los dejaba ingresar, así que se ingresaron por la ventana a escondidas.</p>
+
+                    <p>De repente se fijaron y era la casa de la Bruja del Bosque. La Bruja se percató de que ellos
+                        estaban en su casa y se puso a buscarlos. La Sapo y el Renacuajo se escondieron detrás de una
+                        tapa que se encontraba cerca del portón.</p>
+
+                    <p>La Sapo se percató de que su amado estaba en una jaula. Ella corrió y logró liberarlo. El
+                        Renacuajo distrajo a la Bruja mientras la Sapo y el Sapo huyeron del lugar. Al cabo de dos días
+                        se encontraron al Renacuajo y todos, con esperanza, vivieron felices.</p>
+
+
+                </div>
+            </div>
+            <!-- Segundo Cuento (placeholder para futuro cuento) -->
+            <div class="story-section">
+                <h2>La sapa caramelo: Jose Miguel Lora Loaiza </h2>
+                <div class="story-content">
+                    <p>Estaba la sapa caramelo sentada en la orilla del rio de Cauca en el peñasco más alto de la
+                        región,
+                        cantaba alegremente mientras veía el paisaje hasta que se encontró con un amigo que la saludó,
+                        cuando empezaron hablar al amigo se le veía un moco y la sapa caramelo puso un gesto de
+                        desagradado pero no le dijo nada, seguían hablando y a la sapa caramelo se puso incómoda por el
+                        moco asomado, ella para sentirse más cómoda le dijo que se limpiara mientras se sentaban al lado
+                        de una estaca para seguir hablando luego de un rato se alejaron de la estaca y se dirigieron
+                        hacia
+                        la casa de la sapa caramelo, al llegar la mamá de la sapa caramelo estaba desenredando un nudo
+                        muy grande, era tan grande que no podía sola, así que, le dijo a la sapa caramelo y al amigo que
+                        le
+                        ayudaran, así que, ellos aceptaron, la sapa caramelo cogió una silla y se sentó, el amigo cogió
+                        una
+                        tapa y se acomodó al lado de la sapa caramelo, la mamá siguió de pie, los tres estaban
+                        concentrados desenredando el nudo con esperanza de poder acabar y irse a jugar, lo hicieron con
+                        paciencia pero sin perder la esperanza, hasta que al fin terminaron y se fueron a jugar felices.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Sección Película (Funciones del lenguaje) -->
+        <section id="pelicula" class="section">
+            <h2>Funciones del Lenguaje</h2>
+            <div class="movie-content full-text">
+                <div class="movie-text">
+                    <h3>El Lenguaje Emotivo: Conectando a un Nivel Más Profundo</h3>
+                    <p>Una exploración de cómo las palabras, los gestos y las imágenes forjan vínculos inquebrantables.
+                    </p>
+
+                    <h4>El Poder de las Palabras Sentidas</h4>
+                    <p>El lenguaje emotivo no es solo lo que decimos, sino cómo lo hacemos sentir. Transforma la
+                        información simple en una experiencia memorable.</p>
+
+                    <h4>Resonancia • Persuasión • Vulnerabilidad • Memoria</h4>
+                    <ul>
+                        <li><strong>Resonancia:</strong> Crear una vibración empática con el receptor.</li>
+                        <li><strong>Persuasión:</strong> Influir no solo en la razón, sino en el corazón.</li>
+                        <li><strong>Vulnerabilidad:</strong> Mostrar autenticidad para generar confianza.</li>
+                        <li><strong>Memoria:</strong> Las emociones fijan los mensajes en la mente.</li>
+                    </ul>
+
+                    <h4>La Primacía de lo Visual y Sensorial</h4>
+                    <p>Las imágenes y las experiencias sensoriales son el conducto más directo hacia nuestras emociones.
+                        Un 80% de nuestra comunicación más profunda se establece sin una sola palabra.</p>
+                    <p><em>El Dato Clave:</em> El cerebro procesa las imágenes 60,000 veces más rápido que el texto. Las
+                        emociones asociadas a estas imágenes se activan de inmediato.</p>
+
+                    <h4>Arquetipos Emocionales en la Narrativa</h4>
+                    <p>Para crear un vínculo duradero, debemos apelar a historias y sentimientos universales. Utilizamos
+                        arquetipos para simplificar la complejidad emocional.</p>
+                    <ul>
+                        <li><strong>Éxito y Logro:</strong> La aspiración a superar obstáculos.</li>
+                        <li><strong>Seguridad y Pertenencia:</strong> El deseo de ser aceptado y protegido.</li>
+                        <li><strong>Exploración y Asombro:</strong> La curiosidad y el anhelo de lo nuevo.</li>
+                        <li><strong>Amor y Conexión:</strong> La necesidad fundamental de afecto.</li>
+                        <li><strong>Resolución y Claridad:</strong> El alivio de encontrar la solución.</li>
+                    </ul>
+
+                    <p>Al tocar estas fibras sensibles, convertimos una comunicación unidireccional en un diálogo
+                        emocional.</p>
+
+                    <h4>Cerrando la Brecha Emocional</h4>
+                    <p>Integrar el lenguaje emotivo requiere intencionalidad. Es la llave para una comunicación más
+                        impactante, auténtica y humanizada.</p>
+
+                    <blockquote>"No recordamos los hechos, recordamos cómo nos hicieron sentir." — Maya Angelou
+                    </blockquote>
+
+                    <h4>Recomendaciones</h4>
+                    <ul>
+                        <li>Sé auténtico en tu expresión.</li>
+                        <li>Prioriza imágenes que evoquen sensaciones.</li>
+                        <li>Cuenta historias que revelen humanidad.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divisor para funciones del lenguaje -->
+            <div class="content-divider">
+                <hr>
+                <p class="divider-text">~ Más sobre Funciones del Lenguaje - Jose Miguel Lora Loaiza ~</p>
+                <hr>
+            </div>
+
+            <div class="additional-content">
+                <h1>Función Fática del Lenguaje</h1>
+
+                <h2>1. ¿Qué es la función fática?</h2>
+                <p>
+                    La función fática del lenguaje es la que se utiliza para <strong>iniciar, mantener o
+                        finalizar</strong> una conversación
+                    y para comprobar que el canal de comunicación está funcionando correctamente.
+                    Su propósito no es transmitir información nueva, sino asegurar que el contacto entre los
+                    interlocutores se mantenga.
+                </p>
+
+                <h3>Características principales</h3>
+                <ul>
+                    <li>Verifica si el canal de comunicación está abierto.</li>
+                    <li>Sirve para mantener la interacción sin agregar contenido relevante.</li>
+                    <li>Permite confirmar que el mensaje está siendo recibido.</li>
+                    <li>Incluye frases rutinarias y automáticas.</li>
+                    <li>Puede aparecer al inicio, durante o al final de una conversación.</li>
+                </ul>
+
+                <h2>2. Importancia de la función fática</h2>
+                <ul>
+                    <li>Facilita el inicio de conversaciones.</li>
+                    <li>Evita silencios incómodos en interacciones sociales.</li>
+                    <li>Asegura que ambos interlocutores se mantengan atentos.</li>
+                    <li>Permite comprobar si un mensaje se ha escuchado correctamente.</li>
+                    <li>Ayuda a cerrar conversaciones de manera cordial.</li>
+                </ul>
+
+                <h2>3. Recursos lingüísticos de la función fática</h2>
+                <ul>
+                    <li><strong>Saludos:</strong> “Hola”, “Buenos días”, “¿Qué tal?”</li>
+                    <li><strong>Comprobación del canal:</strong> “¿Me oyes?”, “¿Estás ahí?”</li>
+                    <li><strong>Mantenedores del contacto:</strong> “Ajá”, “Sí, claro”, “Entiendo”.</li>
+                    <li><strong>Cierre conversacional:</strong> “Bueno, nos vemos”, “Hasta luego”.</li>
+                    <li><strong>Pequeñas frases sociales:</strong> “Qué clima más raro”, “¿Cómo va todo?”</li>
+                </ul>
+
+                <h2>4. Ejemplos de función fática</h2>
+
+                <h3>A. Inicio de conversación</h3>
+                <ul>
+                    <li>“Hola, ¿me escuchas?”</li>
+                    <li>“¿Qué tal?”</li>
+                    <li>“Buenas tardes.”</li>
+                </ul>
+
+                <h3>B. Mantenimiento del contacto</h3>
+                <ul>
+                    <li>“Ajá…”</li>
+                    <li>“Sí, te sigo escuchando.”</li>
+                    <li>“Ya veo, continúa.”</li>
+                </ul>
+
+                <h3>C. Comprobación del canal</h3>
+                <ul>
+                    <li>“¿Me oyes bien?”</li>
+                    <li>“¿Se cortó?”</li>
+                    <li>“¿Sigue ahí?”</li>
+                </ul>
+
+                <h3>D. Cierre de conversación</h3>
+                <ul>
+                    <li>“Bueno, hablamos luego.”</li>
+                    <li>“Nos vemos.”</li>
+                    <li>“Cuídate.”</li>
+                </ul>
+
+                <h2>5. Función fática en situaciones reales</h2>
+
+                <h3>En conversaciones presenciales</h3>
+                <ul>
+                    <li>Decir “¿Sí?” mientras se escucha a alguien.</li>
+                    <li>Saludar antes de iniciar un tema importante.</li>
+                    <li>Comentar algo trivial para evitar silencios.</li>
+                </ul>
+
+                <h3>En llamadas telefónicas</h3>
+                <ul>
+                    <li>“¿Hola?, ¿me escuchas?”</li>
+                    <li>“La señal está rara, ¿sigues ahí?”</li>
+                    <li>“Bueno, adiós.”</li>
+                </ul>
+
+                <h3>En redes sociales o chats</h3>
+                <ul>
+                    <li>“¿Estás?”</li>
+                    <li>“¿Hola?”</li>
+                    <li>“¿Sigues escribiendo?”</li>
+                </ul>
+
+                <h2>6. Análisis de la función fática</h2>
+                <p>Para analizarla correctamente, se recomienda:</p>
+                <ul>
+                    <li>Identificar si el mensaje aporta información o solo mantiene el contacto.</li>
+                    <li>Observar si inicia, prolonga o cierra la comunicación.</li>
+                    <li>Notar si se usa para evitar silencios.</li>
+                    <li>Distinguirla de la función referencial (informativa) y emotiva (expresión de sentimientos).</li>
+                </ul>
+
+                <h2>7. Ejemplos cotidianos interpretados</h2>
+
+                <h3>1. “Hola, ¿cómo estás?”</h3>
+                <p>No siempre se busca saber cómo está la persona; suele ser solo un saludo.</p>
+
+                <h3>2. “¿Me oyes?”</h3>
+                <p>Comprueba el canal de comunicación.</p>
+
+                <h3>3. “Ajá…”</h3>
+                <p>Indica que se sigue prestando atención.</p>
+
+                <h3>4. “Bueno… nos vemos.”</h3>
+                <p>Función fática de cierre.</p>
+
+                <h2>8. Bibliografía</h2>
+                <p>Fuente: Elaboración propia con fines educativos.</p>
+            </div>
+
+            <!-- Aqui va lo de juan jose -->
+            
+        </section>
+
+        <!-- Sección Reflexión -->
+        <section id="reflexion" class="section">
+            <h2>Reflexión Final</h2>
+            <div class="reflection-content">
+                <blockquote>"La comunicación es el corazón de toda relación humana."</blockquote>
+
+                <p>La comunicación verbal nos da claridad y orden: palabras que explican, preguntas que aclaran. La
+                    comunicación no verbal aporta la emoción y la verdad del cuerpo: miradas, gestos y silencios que a
+                    menudo dicen más que cualquier frase. En la película analizamos cómo, en ausencia de palabras, los
+                    gestos y las imágenes construyen significado y cercanía.</p>
+
+                <p>Practica unir lo que dices con lo que muestras: habla con claridad, escucha con atención y permite
+                    que tus gestos respalden tu verdad. Así, tus mensajes serán entendidos y sentidos.</p>
+
+                <!-- Divisor para otra reflexión futura -->
+                <div class="content-divider">
+                    <hr>
+                    <p class="divider-text">~ Reflexion jose miguel ~</p>
+                    <hr>
+                </div>
+
+                <div class="additional-content">
+                    <h2>Reflexión Conclusiva</h2>
+                    <div class="reflection-section">
+
+                        <blockquote>"Hablar nos conecta, pero comprendernos nos transforma."</blockquote>
+
+                        <p>
+                            La comunicación humana no solo existe para transmitir información, sino para construir
+                            vínculos.
+                            La palabra abre puertas al entendimiento, pero son los matices —las pausas, la mirada, la
+                            postura—
+                            los que revelan lo que realmente sentimos. En muchas historias y situaciones, descubrimos
+                            que
+                            el mensaje más poderoso no es el que se pronuncia, sino el que se interpreta.
+                        </p>
+
+                        <p>
+                            Cultivar una comunicación auténtica implica coherencia: que lo que decimos coincida con lo
+                            que
+                            expresamos de manera natural. Cuando el lenguaje verbal y el no verbal trabajan juntos,
+                            el mensaje fluye con honestidad y genera confianza en quienes nos escuchan.
+                        </p>
+
+                     
+
+                        <div class="extra-reflection">
+                            <h3>Aca pone la reflexión</h3>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Blog de Comunicación. Creado por José Miguel y Juan Esteban</p>
+            <p>Dedicado a mejorar la comunicación en el mundo</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
